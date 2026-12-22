@@ -4,7 +4,7 @@ The plates, maps, text, and data in this repository are licensed under the Creat
 
 You may share and adapt this material for noncommercial purposes if you give credit, link to the license, and say what you changed. Credit it as:
 
-> Spencer Ferrier, Collateral Landscapes: A Financial Geography of AI Compute and the American Grid (2026), CC BY-NC 4.0.
+> Spencer Ferrier, Compute Atlas of the United States, 2027 (2026), CC BY-NC 4.0.
 
 For commercial use, contact the author.
 
